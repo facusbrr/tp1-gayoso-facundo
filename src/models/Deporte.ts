@@ -6,7 +6,5 @@ export abstract class Deporte {
     public readonly maxPorEquipo: number,
   ) { }
 
-  validar(equipo: Equipo) {
-    return `Si es un equipo: ${equipo}`
-  }
+  abstract validar(equipo: Equipo): boolean
 }
